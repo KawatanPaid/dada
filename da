@@ -1,4 +1,3 @@
-pcall(function() getgenv().SITHRA_SAFE_MODE = true end)
 --[[
     SITHRA ESP  |  Roblox
     ------------------------------------------------------------------
